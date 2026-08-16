@@ -1,0 +1,33 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# Builds
+/[Bb]uild/
+/[Bb]uilds/
+
+# Visual Studio / IDE
+.vs/
+.idea/
+
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Crash files
+sysinfo.txt
+mono_crash.*
+
+# Unity temporary files
+*.tmp
+*.bak
